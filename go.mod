@@ -15,7 +15,7 @@ require (
 	github.com/go-sql-driver/mysql v1.11.0
 	github.com/gosnmp/gosnmp v1.47.0
 	github.com/jackc/pgx/v5 v5.13.0
-	github.com/stmcginnis/gofish v0.28.0
+	github.com/stmcginnis/gofish v0.29.0
 	github.com/xuri/excelize/v2 v2.11.1
 	golang.org/x/crypto v0.62.0
 	golang.org/x/net v0.65.0
